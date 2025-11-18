@@ -1,0 +1,26 @@
+{
+  "timestamp": "2025-11-15T10:53:01.357160Z",
+  "target": "Length of Stay",
+  "features": [
+    "Facility Name",
+    "Health Service Area",
+    "Hospital County",
+    "Age Group",
+    "Gender",
+    "Race",
+    "Ethnicity",
+    "Type of Admission",
+    "Patient Disposition",
+    "APR DRG Description",
+    "APR Severity of Illness Description",
+    "APR Risk of Mortality",
+    "CCS Diagnosis Description"
+  ],
+  "train_rows": 2095934,
+  "test_rows": 523984,
+  "metrics": {
+    "MAE": 2.7748600135839645,
+    "RMSE": 5.8782387358935475,
+    "R2": 0.39271740753671114
+  }
+}

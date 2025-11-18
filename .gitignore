@@ -1,0 +1,13 @@
+# Ignore dataset
+data/*.csv
+
+# Ignore heavy model files
+*.pkl
+notebooks/artifacts/*.pkl
+
+# Ignore Jupyter cache
+.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
